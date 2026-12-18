@@ -12,6 +12,14 @@ const router = createBrowserRouter(
           lazy: () => import('../pages/DoctorsPage'),
         },
         {
+          path: 'doctors/:id',
+          lazy: () => import('../pages/DoctorDetailsPage'),
+        },
+        {
+          path: 'appointments/new',
+          lazy: () => import('../pages/BookAppointmentPage'),
+        },
+        {
           path: '*',
           lazy: () => import('../pages/NotFoundPage'),
         },
