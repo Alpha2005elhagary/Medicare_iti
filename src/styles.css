@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+
+  --c-primary: 37 99 235;
+  --c-on-primary: 255 255 255;
+  --c-primary-container: 219 225 255;
+  --c-on-primary-container: 0 23 75;
+  --c-primary-soft: 238 240 255;
+  --c-secondary: 0 106 97;
+  --c-on-secondary: 255 255 255;
+  --c-secondary-container: 179 255 243;
+  --c-on-secondary-container: 0 32 29;
+  --c-teal: 13 148 136;
+  --c-teal-soft: 242 255 252;
+  --c-background: 248 250 252;
+  --c-on-background: 15 23 42;
+  --c-surface: 255 255 255;
+  --c-on-surface: 15 23 42;
+  --c-on-surface-variant: 100 116 139;
+  --c-surface-container-lowest: 255 255 255;
+  --c-surface-container-low: 248 250 252;
+  --c-surface-container: 241 245 249;
+  --c-surface-container-high: 226 232 240;
+  --c-outline: 226 232 240;
+  --c-outline-strong: 203 213 225;
+  --c-success: 18 136 62;
+  --c-success-text: 0 110 45;
+  --c-success-container: 197 255 200;
+  --c-on-success-container: 0 57 20;
+  --c-warning: 165 106 7;
+  --c-warning-text: 133 83 0;
+  --c-warning-container: 255 238 222;
+  --c-on-warning-container: 71 42 0;
+  --c-error: 220 38 38;
+  --c-on-error: 255 255 255;
+  --c-error-container: 255 237 234;
+  --c-on-error-container: 105 0 5;
+  --c-scrim: 15 23 42;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --c-primary: 138 180 255;
+  --c-on-primary: 11 27 51;
+  --c-primary-container: 30 58 138;
+  --c-on-primary-container: 219 225 255;
+  --c-primary-soft: 27 42 74;
+  --c-secondary: 94 234 212;
+  --c-on-secondary: 0 55 49;
+  --c-secondary-container: 0 79 71;
+  --c-on-secondary-container: 179 255 243;
+  --c-teal: 45 212 191;
+  --c-teal-soft: 15 46 43;
+  --c-background: 11 18 32;
+  --c-on-background: 226 232 240;
+  --c-surface: 17 24 39;
+  --c-on-surface: 241 245 249;
+  --c-on-surface-variant: 148 163 184;
+  --c-surface-container-lowest: 11 18 32;
+  --c-surface-container-low: 15 23 42;
+  --c-surface-container: 30 41 59;
+  --c-surface-container-high: 51 65 85;
+  --c-outline: 42 54 72;
+  --c-outline-strong: 71 85 105;
+  --c-success: 74 222 128;
+  --c-success-text: 134 239 172;
+  --c-success-container: 20 83 45;
+  --c-on-success-container: 220 252 231;
+  --c-warning: 251 191 36;
+  --c-warning-text: 252 211 77;
+  --c-warning-container: 74 52 16;
+  --c-on-warning-container: 255 238 222;
+  --c-error: 248 113 113;
+  --c-on-error: 69 10 10;
+  --c-error-container: 76 29 29;
+  --c-on-error-container: 254 202 202;
+  --c-scrim: 0 0 0;
+}
+
+html,
+body {
+  background-color: rgb(var(--c-background));
+  color: rgb(var(--c-on-background));
+}
+
+body {
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+/* Keep native controls (dropdowns, date pickers, checkboxes) in the active theme. */
+select option,
+select optgroup {
+  background-color: rgb(var(--c-surface));
+  color: rgb(var(--c-on-surface));
+}
+
+input[type='date'],
+input[type='time'],
+input[type='search'] {
+  color-scheme: inherit;
+}
+
+/* Stop Chrome autofill from painting a light background in dark mode. */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: rgb(var(--c-on-surface));
+  -webkit-box-shadow: 0 0 0 1000px rgb(var(--c-surface)) inset;
+  box-shadow: 0 0 0 1000px rgb(var(--c-surface)) inset;
+  caret-color: rgb(var(--c-on-surface));
+  transition: background-color 9999s ease-out 0s;
+}
+
+::selection {
+  background-color: rgb(var(--c-primary) / 0.3);
+}
+
+.font-display, .font-headline, .font-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
